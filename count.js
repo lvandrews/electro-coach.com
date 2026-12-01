@@ -1,4 +1,4 @@
-// Cookie-free visit counts for electro-coach.com (Lela, 2 Nov 2026), sent to Aptabase
+// Cookie-free visit counts for electro-coach.com (since 2 Nov 2026), sent to Aptabase
 // (aptabase.com) under the website's own app key, apart from the app's usage counts.
 //
 // Each page opened sends one count: which page (home, privacy or terms) and the website that
