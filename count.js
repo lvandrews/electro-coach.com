@@ -1,7 +1,7 @@
 // Cookie-free visit counts for electro-coach.com (since 2 Nov 2026), sent to Aptabase
 // (aptabase.com) under the website's own app key, apart from the app's usage counts.
 //
-// Each page opened sends one count: which page (home, privacy or terms) and the website that
+// Each page opened sends one count: which page (home, updates, privacy or terms) and the website that
 // sent the visitor (just its name, or "direct"), with the browser's language. Aptabase works
 // out the country and the kind of device from the connection and doesn't store the address.
 // No cookies, nothing stored in the browser, no ID. Nothing is sent when the browser asks
@@ -11,7 +11,7 @@
     var n = navigator;
     if (n.doNotTrack === '1' || window.doNotTrack === '1' || n.globalPrivacyControl === true) return;
     if (location.hostname !== 'electro-coach.com' || !window.fetch) return;
-    var pages = { '/': 'home', '/index.html': 'home', '/privacy.html': 'privacy', '/terms.html': 'terms' };
+    var pages = { '/': 'home', '/index.html': 'home', '/updates/': 'updates', '/updates/index.html': 'updates', '/privacy.html': 'privacy', '/terms.html': 'terms' };
     var page = pages[location.pathname] || 'other';
     var from = 'direct';
     if (document.referrer) {
